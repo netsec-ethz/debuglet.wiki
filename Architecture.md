@@ -22,4 +22,4 @@ Executors initiate both control connections to the dispatcher, so they do not ne
 
 The repository deliberately keeps the dispatcher, executor, CLI, SDKs, protocol, and deployment tooling together today because they share a protocol and release lifecycle. A future release will publish role-specific artifacts; track [issue #275](https://github.com/netsec-ethz/debuglet/issues/275).
 
-The detailed package map, control paths, run flow, persistent-state behavior, and extension guidance are in the [architecture guide](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/ARCHITECTURE.md).
+The detailed package map, control paths, run flow, persistent-state behavior, and extension guidance are in the [architecture guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/ARCHITECTURE.md).

@@ -24,7 +24,7 @@ dbl --dispatcher research run --sample hello --wait --allow-remote-test
 
 `--allow-remote-test` makes a deliberate acknowledgement that the TEST payment workflow is being used remotely.
 
-The CLI guide covers saved connections, credentials, submission, cancellation, results, and JSON output: [CLI reference](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/CLI.md). The [HTTP API guide](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/API.md) and [OpenAPI document](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/api/openapi.yaml) are the contracts for non-Go clients. Go applications should use the supported [`pkg/client`](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/SDK.md) SDK.
+The CLI guide covers saved connections, credentials, submission, cancellation, results, and JSON output: [CLI reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/CLI.md). The [HTTP API guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/API.md) and [OpenAPI document](https://github.com/netsec-ethz/debuglet/blob/main/api/openapi.yaml) are the contracts for non-Go clients. Go applications should use the supported [`pkg/client`](https://github.com/netsec-ethz/debuglet/blob/main/docs/SDK.md) SDK.
 
 ## Write a debuglet
 

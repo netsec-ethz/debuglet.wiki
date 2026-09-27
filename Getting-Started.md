@@ -13,7 +13,7 @@ dbl demo
 
 `dbl demo` starts temporary local roles, runs a real WASM/TCP measurement, verifies the result, then cleans up. It requires no network service, account, compiler, root access, or hand-written daemon configuration.
 
-For offline installation, prerequisites, and an exact explanation of installed paths, use the [installation guide](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/README-install.md).
+For offline installation, prerequisites, and an exact explanation of installed paths, use the [installation guide](https://github.com/netsec-ethz/debuglet/blob/main/README-install.md).
 
 ## Run local roles separately
 

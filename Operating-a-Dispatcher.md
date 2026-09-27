@@ -24,4 +24,4 @@ dbl --dispatcher research nodes
 
 The loopback-only local profile is the only credential-free mode. A managed dispatcher authenticates every non-public operation and authorizes access to the account that owns the resource or to an operator. Native clients use account keys; the browser console may offer an external identity provider when configured.
 
-Read the [configuration reference](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/configuration.md), [API authorization matrix](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/API.md), and [security model](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/SECURITY.md) before changing authentication or exposure.
+Read the [configuration reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/configuration.md), [API authorization matrix](https://github.com/netsec-ethz/debuglet/blob/main/docs/API.md), and [security model](https://github.com/netsec-ethz/debuglet/wiki/Security-and-supported-scope) before changing authentication or exposure.
