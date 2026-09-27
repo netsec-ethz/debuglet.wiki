@@ -6,3 +6,4 @@
 * [Deployment and Upgrades](Deployment-and-Upgrades)
 * [Architecture](Architecture)
 * [Development and Releases](Development-and-Releases)
+* [Security and supported scope](Security-and-supported-scope)
