@@ -21,7 +21,7 @@ The current release is **v0.2.0** and targets Linux amd64. The local demo needs 
 
 ## Key links
 
-- [v0.2.0 release](https://github.com/netsec-ethz/debuglet/releases/tag/v0.2.0)
+- [Latest release](https://github.com/netsec-ethz/debuglet/releases/latest)
 - [Installation guide](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/README-install.md)
 - [CLI reference](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/CLI.md)
 - [HTTP API and OpenAPI contract](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/API.md)
