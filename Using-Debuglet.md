@@ -1,7 +1,7 @@
 
 ## Submit a local measurement
 
-After [Getting Started](Getting-Started), choose a saved dispatcher and submit a bundled sample:
+After [Getting Started](Getting-Started), choose a saved dispatcher and submit the bundled `hello` debuglet:
 
 ```sh
 dbl connect http://127.0.0.1:9000 --name local
@@ -26,13 +26,13 @@ dbl --dispatcher research run --sample hello --wait --allow-remote-test
 
 The CLI guide covers saved connections, credentials, submission, cancellation, results, and JSON output: [CLI reference](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/CLI.md). The [HTTP API guide](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/API.md) and [OpenAPI document](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/api/openapi.yaml) are the contracts for non-Go clients. Go applications should use the supported [`pkg/client`](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/SDK.md) SDK.
 
-## Write a guest
+## Write a debuglet
 
-Guests are WASI command modules. Build a Go sample with:
+Debuglets are WASI command modules. Build a Go example with:
 
 ```sh
 make wasm SAMPLE_DIR=examples/debuglets/go/hello-local
 dbl run --wasm examples/debuglets/go/hello-local/debuglet.wasm --wait
 ```
 
-Start from the [guest examples](https://github.com/netsec-ethz/debuglet/tree/v0.2.0/examples/debuglets) and use the [guest guide](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/GUESTS.md) for the ABI and host functions.
+Start from the [debuglet examples](https://github.com/netsec-ethz/debuglet/tree/main/examples/debuglets) and use the [debuglet guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/DEBUGLETS.md) for the ABI and host functions.

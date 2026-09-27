@@ -17,7 +17,7 @@ For offline installation, prerequisites, and an exact explanation of installed p
 
 ## Run local roles separately
 
-This is useful while learning the lifecycle or developing a guest:
+This is useful while learning the lifecycle or developing a debuglet:
 
 ```sh
 # terminal 1

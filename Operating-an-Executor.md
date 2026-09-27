@@ -1,5 +1,5 @@
 
-An executor runs guest measurements. It has no public control listener: it dials the dispatcher over two authenticated control paths. Operators normally need only the executor package, a configuration file, its persistent SQLite state, and its transport credentials.
+An executor runs debuglet measurements. It has no public control listener: it dials the dispatcher over two authenticated control paths. Operators normally need only the executor package, a configuration file, its persistent SQLite state, and its transport credentials.
 
 ## Before you start
 

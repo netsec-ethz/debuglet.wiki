@@ -1,5 +1,5 @@
 
-Debuglet runs small WebAssembly programs for network measurements. A **dispatcher** accepts jobs and stores results; **executors** run the programs within their configured time and bandwidth budgets. The project ships a CLI (`dbl`), a Go client SDK, a WASI guest SDK, and example measurements.
+Debuglet runs small WebAssembly programs for network measurements. A **dispatcher** accepts jobs and stores results; **executors** run the programs within their configured time and bandwidth budgets. The project ships a CLI (`dbl`), a Go client SDK, a WASI debuglet SDK, and example measurements.
 
 This Wiki is a concise map for users and operators. Versioned documentation in the [repository](https://github.com/netsec-ethz/debuglet/tree/v0.2.0) is the authoritative reference.
 

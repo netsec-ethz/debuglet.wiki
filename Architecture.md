@@ -16,7 +16,7 @@ sequenceDiagram
     Client->>Dispatcher: read state and logs
 ```
 
-The dispatcher owns the public HTTP API, accounts, result storage, scheduling decisions, and the executor registry. An executor receives work, enforces its local scheduler and resource limits, runs the WASI guest, and streams output and lifecycle updates back to the dispatcher.
+The dispatcher owns the public HTTP API, accounts, result storage, scheduling decisions, and the executor registry. An executor receives work, enforces its local scheduler and resource limits, runs the debuglet, and streams output and lifecycle updates back to the dispatcher.
 
 Executors initiate both control connections to the dispatcher, so they do not need a public inbound control port. A session is active only when both paths work and the shared session credentials match.
 
