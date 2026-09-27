@@ -23,4 +23,4 @@ Production executor deployment is intentionally manual. CI validates source and 
 
 Keep a known-good package and a pre-upgrade database backup. Do not point an older daemon at a newer database unless its release documentation explicitly supports the downgrade. An interrupted executor run is quarantined rather than resumed; inspect its state and logs after the executor returns.
 
-See [deployment inputs](https://github.com/netsec-ethz/debuglet/blob/main/deploy/README.md), [environment and stored-state rules](https://github.com/netsec-ethz/debuglet/blob/main/docs/environments.md), and [systemd deployment](https://github.com/netsec-ethz/debuglet/tree/main/deploy/ansible).
+See [deployment inputs](https://github.com/netsec-ethz/debuglet/blob/main/deploy/README.md), [environment and stored-state rules](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/local-checks.md), and [systemd deployment](https://github.com/netsec-ethz/debuglet/tree/main/deploy/ansible).

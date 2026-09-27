@@ -23,6 +23,6 @@ The latest release targets Linux amd64. The local demo needs no service or login
 
 - [Latest release](https://github.com/netsec-ethz/debuglet/releases/latest)
 - [Installation guide](https://github.com/netsec-ethz/debuglet/blob/main/README-install.md)
-- [CLI reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/CLI.md)
-- [HTTP API and OpenAPI contract](https://github.com/netsec-ethz/debuglet/blob/main/docs/API.md)
+- [CLI reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/cli.md)
+- [HTTP API and OpenAPI contract](https://github.com/netsec-ethz/debuglet/blob/main/docs/api.md)
 - [Report a vulnerability](https://github.com/netsec-ethz/debuglet/security/advisories/new)

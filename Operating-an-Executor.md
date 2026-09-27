@@ -26,4 +26,4 @@ The executor must be listed and ready before it can receive work. Check the serv
 - Limit outbound network access according to the destinations you authorize for measurements.
 - Treat executor credentials and its database as host-local secrets.
 
-The complete configuration reference, recovery procedure, and systemd deployment details are in the [deployment documentation](https://github.com/netsec-ethz/debuglet/tree/main/deploy) and [executor recovery guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/executor-recovery.md).
+The complete configuration reference, recovery procedure, and systemd deployment details are in the [deployment documentation](https://github.com/netsec-ethz/debuglet/tree/main/deploy) and [executor recovery guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/executor-recovery.md).

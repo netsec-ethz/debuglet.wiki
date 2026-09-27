@@ -24,7 +24,7 @@ dbl --dispatcher research run --sample hello --wait --allow-remote-test
 
 `--allow-remote-test` makes a deliberate acknowledgement that the TEST payment workflow is being used remotely.
 
-The CLI guide covers saved connections, credentials, submission, cancellation, results, and JSON output: [CLI reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/CLI.md). The [HTTP API guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/API.md) and [OpenAPI document](https://github.com/netsec-ethz/debuglet/blob/main/api/openapi.yaml) are the contracts for non-Go clients. Go applications should use the supported [`pkg/client`](https://github.com/netsec-ethz/debuglet/blob/main/docs/SDK.md) SDK.
+The CLI guide covers saved connections, credentials, submission, cancellation, results, and JSON output: [CLI reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/cli.md). The [HTTP API guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/api.md) and [OpenAPI document](https://github.com/netsec-ethz/debuglet/blob/main/api/openapi.yaml) are the contracts for non-Go clients. Go applications should use the supported [Go client library](https://github.com/netsec-ethz/debuglet/blob/main/docs/client.md).
 
 ## Write a debuglet
 
@@ -35,4 +35,4 @@ make wasm SAMPLE_DIR=examples/debuglets/go/hello-local
 dbl run --wasm examples/debuglets/go/hello-local/debuglet.wasm --wait
 ```
 
-Start from the [debuglet examples](https://github.com/netsec-ethz/debuglet/tree/main/examples/debuglets) and use the [debuglet guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/DEBUGLETS.md) for the ABI and host functions.
+Start from the [debuglet examples](https://github.com/netsec-ethz/debuglet/tree/main/examples/debuglets) and use the [debuglet guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/debuglets.md) for the ABI and host functions.

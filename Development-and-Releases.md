@@ -11,7 +11,7 @@ make ci-package
 make ci-local
 ```
 
-Run focused package tests while changing code, then use the full set before opening a pull request. Generated protocol and SQL code must be regenerated and committed when their source changes. See the [CI guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/ci.md) and [architecture guide](Architecture) for ownership boundaries.
+Run focused package tests while changing code, then use the full set before opening a pull request. Generated protocol and SQL code must be regenerated and committed when their source changes. See the [CI guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/development/ci.md) and [architecture guide](Architecture) for ownership boundaries.
 
 ## Releases
 
