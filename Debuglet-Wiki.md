@@ -17,7 +17,7 @@ This Wiki is a concise map for users and operators. Versioned documentation in t
 
 ## Supported scope
 
-The current release is **v0.2.0** and targets Linux amd64. The local demo needs no service or login. Remote deployments require authentication and transport security. Debuglet is an alpha: read the [security model and limits](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/SECURITY.md) before operating it on a network you do not fully control.
+The current latest release targets Linux amd64. The local demo needs no service or login. Remote deployments require authentication and transport security. Debuglet is an alpha: read the [security model and limits](https://github.com/netsec-ethz/debuglet/blob/v0.2.0/docs/SECURITY.md) before operating it on a network you do not fully control.
 
 ## Key links
 
