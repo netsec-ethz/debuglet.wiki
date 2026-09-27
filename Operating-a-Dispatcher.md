@@ -1,4 +1,3 @@
-# Operating a Dispatcher
 
 A dispatcher exposes the HTTP API, stores accounts and measurement results, schedules jobs, and coordinates executors. It owns persistent SQLite state and must be backed up before an upgrade.
 

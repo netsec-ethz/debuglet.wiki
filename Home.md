@@ -1,4 +1,3 @@
-# Debuglet Wiki
 
 Debuglet runs small WebAssembly programs for network measurements. A **dispatcher** accepts jobs and stores results; **executors** run the programs within their configured time and bandwidth budgets. The project ships a CLI (`dbl`), a Go client SDK, a WASI guest SDK, and example measurements.
 

@@ -1,4 +1,3 @@
-# Getting Started
 
 Use the released Linux amd64 package, then run the self-contained demo:
 

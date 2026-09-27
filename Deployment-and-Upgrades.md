@@ -1,4 +1,3 @@
-# Deployment and Upgrades
 
 Debuglet supports two separate shapes:
 

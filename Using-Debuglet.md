@@ -1,4 +1,3 @@
-# Using Debuglet
 
 ## Submit a local measurement
 

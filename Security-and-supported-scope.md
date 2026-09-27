@@ -1,4 +1,3 @@
-# Security and supported scope
 
 Debuglet v0.2.0 is an alpha for trusted Linux amd64 environments. It is suitable for controlled evaluation and development. It is not a general-purpose sandbox or a production payment system.
 

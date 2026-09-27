@@ -1,4 +1,3 @@
-# Development and Releases
 
 ## Develop and contribute
 
