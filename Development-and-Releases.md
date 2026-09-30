@@ -15,7 +15,9 @@ Run focused package tests while changing code, then use the full set before open
 
 ## Releases
 
-Debuglet follows semantic versioning and keeps release notes in [CHANGELOG.md](https://github.com/netsec-ethz/debuglet/blob/main/CHANGELOG.md). A release tag must point at a reviewed, tested `main` commit. Build the package from a clean checkout, verify its checksum manifest, publish the three release files, and then deploy only through the explicit upgrade procedure.
+Debuglet follows semantic versioning and keeps release notes in [CHANGELOG.md](https://github.com/netsec-ethz/debuglet/blob/main/CHANGELOG.md). A release tag must point at a reviewed, tested `main` commit. Build the package from a clean checkout and verify its checksum manifests. Published v0.2.0 has three full-bundle assets: its archive, installer and checksums. Newer source builds also produce separate CLI, executor and dispatcher archives with their own installers and checksums; publish those alongside the full bundle when releasing that version. Include the compatibility sidecar when the selected build produces it. The [installation reference](https://github.com/netsec-ethz/debuglet/blob/main/README-install.md#install-one-component) lists the exact component filenames.
+
+A development archive named `v0.0.0-dev.<revision>` is not a versioned release payload. Build from the selected release tag using the supported release build environment; verify the version and source revision inside every archive before publication. Deploy only through the explicit upgrade procedure.
 
 Do not equate a GitHub release with a production rollout. Deployment requires a separate, reviewed action in the environment that can reach the hosts, plus post-deploy health and measurement verification.
 

@@ -21,6 +21,10 @@ Production executor deployment is intentionally manual. CI validates source and 
 
 ## Rollback and recovery
 
-Keep a known-good package and a pre-upgrade database backup. Do not point an older daemon at a newer database unless its release documentation explicitly supports the downgrade. An interrupted executor run is quarantined rather than resumed; inspect its state and logs after the executor returns.
+Keep a known-good package and an offline pre-upgrade copy of each database and its existing `-wal`/`-shm` companions. Use the upgrade procedure from the target version. The current source [upgrade playbook](https://github.com/netsec-ethz/debuglet/blob/main/deploy/ansible/upgrade-database.yml) stages the selected package, checks state and free space, stops the service, and takes this backup before migration. It activates the new executable only after migration succeeds. If migration fails, leave the service stopped; earlier migrations may already have committed. Diagnose the reported version and retry with the same candidate, or restore the complete offline backup before restarting the previous package. Never combine an old database with newer WAL companions. Foreground local-role state is package-bound; changing its version metadata is not an upgrade procedure. Do not point an older daemon at a newer database unless its release documentation explicitly supports the downgrade. An interrupted executor run is quarantined rather than resumed; inspect its state and logs after the executor returns.
 
-See [deployment inputs](https://github.com/netsec-ethz/debuglet/blob/main/deploy/README.md), [environment and stored-state rules](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/local-checks.md), and [systemd deployment](https://github.com/netsec-ethz/debuglet/tree/main/deploy/ansible).
+See [deployment inputs](https://github.com/netsec-ethz/debuglet/blob/main/deploy/README.md), [state and upgrade reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/configuration.md#state-and-upgrades), and [systemd deployment](https://github.com/netsec-ethz/debuglet/tree/main/deploy/ansible).
+
+For port, executor connection, OAuth, readiness or state-version failures, start
+with the [troubleshooting guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/troubleshooting.md)
+for the package you installed.

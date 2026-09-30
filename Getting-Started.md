@@ -32,3 +32,7 @@ dbl run --sample hello --wait
 ```
 
 The local profile is deliberately loopback-only and credential-free. Do not use it for a networked service.
+
+For port, executor connection, OAuth, readiness or state-version failures, start
+with the [troubleshooting guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/troubleshooting.md)
+for the package you installed.

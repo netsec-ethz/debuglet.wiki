@@ -1,7 +1,7 @@
 
 Debuglet runs small WebAssembly programs for network measurements. A **dispatcher** accepts jobs and stores results; **executors** run the programs within their configured time and bandwidth budgets. The project ships a CLI (`dbl`), a Go client SDK, a WASI debuglet SDK, and example measurements.
 
-This Wiki is a concise map for users and operators. Living documentation in the [repository](https://github.com/netsec-ethz/debuglet/tree/main) is the authoritative reference.
+This Wiki is a concise map for users and operators. The [repository documentation](https://github.com/netsec-ethz/debuglet/tree/main/docs) is the authoritative reference. Select the tag matching your installed package: `main` can describe features that have not been released. The [compatibility reference](https://github.com/netsec-ethz/debuglet/blob/main/docs/versions.md) explains the independent package, API, protocol, guest and state version boundaries.
 
 ## Choose a path
 
@@ -13,6 +13,8 @@ This Wiki is a concise map for users and operators. Living documentation in the 
 | Run a dispatcher | [Operating a Dispatcher](Operating-a-Dispatcher) |
 | Deploy or upgrade a service | [Deployment and Upgrades](Deployment-and-Upgrades) |
 | Understand the components and data flow | [Architecture](Architecture) |
+| Diagnose installation or startup | [Troubleshooting](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/troubleshooting.md) |
+| Understand trust and report abuse | [Security and supported scope](Security-and-supported-scope) |
 | Contribute code or publish a release | [Development and Releases](Development-and-Releases) |
 
 ## Supported scope

@@ -7,3 +7,6 @@
 * [Architecture](Architecture)
 * [Development and Releases](Development-and-Releases)
 * [Security and supported scope](Security-and-supported-scope)
+* [Troubleshooting](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/troubleshooting.md)
+* [Versions and compatibility](https://github.com/netsec-ethz/debuglet/blob/main/docs/versions.md)
+* [State and upgrades](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/configuration.md#state-and-upgrades)

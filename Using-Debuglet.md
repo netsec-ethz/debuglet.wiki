@@ -36,3 +36,7 @@ dbl run --wasm examples/debuglets/go/hello-local/debuglet.wasm --wait
 ```
 
 Start from the [debuglet examples](https://github.com/netsec-ethz/debuglet/tree/main/examples/debuglets) and use the [debuglet guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/debuglets.md) for the ABI and host functions.
+
+For port, executor connection, OAuth, readiness or state-version failures, start
+with the [troubleshooting guide](https://github.com/netsec-ethz/debuglet/blob/main/docs/operations/troubleshooting.md)
+for the package you installed.
